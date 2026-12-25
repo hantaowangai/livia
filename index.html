@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livia's little world</title>
+<meta name="claude:search" content="A family page for a two-year-old called Livia, with a photo gallery, a timeline of milestones and letters written to her. Soft pastel, playful design with rounded shapes and tilted photo frames. The photos, milestones and letters are placeholders waiting for real content. Also a baby book or family album page.">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a scrapbook. Soft paper, pastel sticker blobs, photos taped on
+   at a slight tilt, and a wiggly path joining the milestones. One visual world,
+   so the page stays light in every theme. */
+:root {
+  --paper: #fff6ee;
+  --ink: #3d3050;
+  --soft-ink: #7a6c8c;
+  --peach: #ffd3bf;
+  --sky: #cbe7f6;
+  --mint: #cfeeda;
+  --lilac: #e3d8f8;
+  --sun: #ffe59a;
+  --berry: #e8607a;
+  --card: #ffffff;
+  --display: "Baloo 2", "Trebuchet MS", "Comic Sans MS", sans-serif;
+  --body: "Nunito", "Segoe UI", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; border-radius: 8px; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+
+/* Hero */
+.hero { position: relative; padding: 70px 0 90px; text-align: center; overflow: hidden; }
+.blob { position: absolute; border-radius: 50%; z-index: 0; animation: bob 7s ease-in-out infinite; }
+.b1 { width: 230px; height: 230px; background: var(--sky); left: -60px; top: 30px; border-radius: 58% 42% 55% 45% / 50% 60% 40% 50%; }
+.b2 { width: 170px; height: 170px; background: var(--mint); right: -30px; top: 150px; border-radius: 45% 55% 40% 60% / 60% 40% 60% 40%; animation-delay: -2s; }
+.b3 { width: 120px; height: 120px; background: var(--sun); right: 16%; top: 10px; animation-delay: -4s; }
+.b4 { width: 140px; height: 140px; background: var(--lilac); left: 12%; bottom: 20px; border-radius: 50% 50% 42% 58% / 55% 45% 55% 45%; animation-delay: -1s; }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-12px) rotate(4deg); } }
+.hero .wrap { position: relative; z-index: 1; }
+.hello { display: inline-block; font-family: var(--display); font-weight: 700; font-size: 1.15rem; background: var(--card); padding: 6px 18px; border-radius: 999px; box-shadow: 0 3px 0 var(--peach); transform: rotate(-3deg); }
+.hero h1 { font-weight: 800; font-size: clamp(5rem, 22vw, 12rem); letter-spacing: -0.02em; margin-top: 8px; }
+.hero h1 span { display: inline-block; }
+.hero h1 span:nth-child(1) { color: var(--berry); transform: rotate(-5deg); }
+.hero h1 span:nth-child(2) { color: #f2a23a; transform: translateY(8px) rotate(3deg); }
+.hero h1 span:nth-child(3) { color: #4aa9d6; transform: rotate(-3deg); }
+.hero h1 span:nth-child(4) { color: #56b67a; transform: translateY(6px) rotate(4deg); }
+.hero h1 span:nth-child(5) { color: #9a7bd8; transform: rotate(-4deg); }
+.hero .sub { font-size: 1.25rem; color: var(--soft-ink); max-width: 30ch; margin: 6px auto 0; }
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+.jump a { font-family: var(--display); font-weight: 700; text-decoration: none; padding: 10px 22px; border-radius: 999px; background: var(--card); box-shadow: 0 4px 0 rgba(61, 48, 80, 0.14); transition: transform .15s; }
+.jump a:nth-child(1) { background: var(--peach); }
+.jump a:nth-child(2) { background: var(--sky); }
+.jump a:nth-child(3) { background: var(--lilac); }
+.jump a:hover { transform: translateY(-3px) rotate(-2deg); }
+
+/* Sections */
+section { padding: 60px 0; position: relative; }
+.title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.title .dot { width: 46px; height: 46px; border-radius: 50%; flex: none; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.3rem; }
+.title h2 { font-weight: 800; font-size: clamp(2rem, 6vw, 3rem); }
+.lead { color: var(--soft-ink); max-width: 52ch; margin-bottom: 34px; }
+.todo { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--soft-ink); border: 2px dashed currentColor; border-radius: 999px; padding: 2px 12px; }
+
+/* Photos */
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 28px; }
+.snap { background: var(--card); padding: 12px 12px 14px; border-radius: 14px; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.10); position: relative; }
+.snap:nth-child(3n+1) { transform: rotate(-2.5deg); }
+.snap:nth-child(3n+2) { transform: rotate(1.5deg) translateY(10px); }
+.snap:nth-child(3n) { transform: rotate(-1deg); }
+.snap::before { content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 22px; margin-left: -37px; background: var(--sun); opacity: 0.85; border-radius: 3px; transform: rotate(-3deg); }
+.snap .pic { aspect-ratio: 4 / 5; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 12px; }
+.snap img { display: block; width: 100%; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
+.snap:nth-child(4n+1) .pic { background: var(--peach); }
+.snap:nth-child(4n+2) .pic { background: var(--sky); }
+.snap:nth-child(4n+3) .pic { background: var(--mint); }
+.snap:nth-child(4n) .pic { background: var(--lilac); }
+.snap figcaption { font-family: var(--display); font-weight: 500; font-size: 1.05rem; text-align: center; margin-top: 8px; color: var(--soft-ink); }
+
+/* Milestones */
+.moments { background: #fdebdc; border-radius: 48px 48px 0 0; }
+.path { position: relative; display: grid; gap: 22px; max-width: 720px; }
+.path::before { content: ""; position: absolute; left: 27px; top: 10px; bottom: 10px; border-left: 4px dotted var(--berry); opacity: 0.45; }
+.step { position: relative; display: grid; grid-template-columns: 58px 1fr; gap: 18px; align-items: start; }
+.badge { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.1rem; box-shadow: 0 4px 0 rgba(61, 48, 80, 0.12); position: relative; z-index: 1; }
+.step:nth-child(4n+1) .badge { background: var(--sun); }
+.step:nth-child(4n+2) .badge { background: var(--sky); }
+.step:nth-child(4n+3) .badge { background: var(--mint); }
+.step:nth-child(4n) .badge { background: var(--lilac); }
+.note { background: var(--card); border-radius: 22px; padding: 18px 22px; box-shadow: 0 5px 14px rgba(61, 48, 80, 0.07); }
+.note .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
+.note h3 { font-weight: 700; font-size: 1.45rem; margin: 2px 0 4px; }
+.note p { color: var(--soft-ink); }
+
+/* Letters */
+.letters { background: #fdebdc; padding-bottom: 80px; }
+.pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.letter { background: var(--card); border-radius: 6px 26px 26px 6px; padding: 28px 28px 26px 40px; position: relative; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.08); background-image: linear-gradient(to right, transparent 26px, #f6b6c1 26px, #f6b6c1 28px, transparent 28px); }
+.letter .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
+.letter h3 { font-weight: 700; font-size: 1.5rem; margin: 2px 0 10px; }
+.letter p { color: var(--soft-ink); }
+.letter p + p { margin-top: 10px; }
+.letter .sign { font-family: var(--display); font-weight: 700; color: var(--ink); margin-top: 14px; }
+
+footer { text-align: center; padding: 34px 22px 46px; color: var(--soft-ink); font-size: 0.95rem; }
+footer .heart { color: var(--berry); }
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .hero { padding: 48px 0 64px; }
+  .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+  .pages { grid-template-columns: 1fr; }
+  .b3 { right: 2%; top: -20px; width: 70px; height: 70px; }
+  .b4 { left: -50px; width: 110px; height: 110px; }
+  .b1 { width: 150px; height: 150px; left: -70px; top: 10px; }
+  .b2 { width: 110px; height: 110px; right: -50px; top: 170px; }
+  .moments { border-radius: 32px 32px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .blob { animation: none; }
+  .jump a { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+  <div class="wrap">
+    <p class="hello">Hello! This is</p>
+    <h1 aria-label="Livia"><span>L</span><span>i</span><span>v</span><span>i</span><span>a</span></h1>
+    <p class="sub">Two years old, and this is her little corner of the internet.</p>
+    <nav class="jump" aria-label="Sections">
+      <a href="#photos">Photos</a>
+      <a href="#moments">Big moments</a>
+      <a href="#letters">Letters</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="photos">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--peach)">1</span><h2>Photos</h2></div>
+      <p class="lead">Favourite pictures, taped into the album one by one. <span class="todo">Photos to be added</span></p>
+      <div class="photos">
+        <figure class="snap"><div class="pic"><span class="todo">Photo 1</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><div class="pic"><span class="todo">Photo 2</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><div class="pic"><span class="todo">Photo 3</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><div class="pic"><span class="todo">Photo 4</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><div class="pic"><span class="todo">Photo 5</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><div class="pic"><span class="todo">Photo 6</span></div><figcaption>Caption goes here</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="moments" class="moments">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--sky)">2</span><h2>Big moments</h2></div>
+      <p class="lead">The firsts worth remembering, in the order they happened. <span class="todo">Examples, to be replaced</span></p>
+      <ol class="path">
+        <li class="step"><span class="badge">1</span><div class="note"><p class="when">Date to add</p><h3>The day she arrived</h3><p>Where, when, and what that day was like.</p></div></li>
+        <li class="step"><span class="badge">2</span><div class="note"><p class="when">Date to add</p><h3>First smile</h3><p>A line or two about the moment.</p></div></li>
+        <li class="step"><span class="badge">3</span><div class="note"><p class="when">Date to add</p><h3>First steps</h3><p>A line or two about the moment.</p></div></li>
+        <li class="step"><span class="badge">4</span><div class="note"><p class="when">Date to add</p><h3>First word</h3><p>What she said, and to whom.</p></div></li>
+        <li class="step"><span class="badge">5</span><div class="note"><p class="when">Date to add</p><h3>Second birthday</h3><p>How she celebrated turning two.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="letters" class="letters">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--lilac)">3</span><h2>Letters to Livia</h2></div>
+      <p class="lead">Notes for her to read when she is older. <span class="todo">Examples, to be replaced</span></p>
+      <div class="pages">
+        <article class="letter"><p class="when">Date to add</p><h3>Dear Livia,</h3><p>Your first letter goes here. Write it the way you would say it to her.</p><p class="sign">Signed by whoever wrote it</p></article>
+        <article class="letter"><p class="when">Date to add</p><h3>Dear Livia,</h3><p>A second letter goes here. New ones are added at the top as she grows.</p><p class="sign">Signed by whoever wrote it</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><p>Made with <span class="heart" aria-label="love">&#9829;</span> for Livia by her family.</p></footer>
+
+</body>
+</html>
