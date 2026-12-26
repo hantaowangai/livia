@@ -80,6 +80,8 @@ section { padding: 60px 0; position: relative; }
 .snap::before { content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 22px; margin-left: -37px; background: var(--sun); opacity: 0.85; border-radius: 3px; transform: rotate(-3deg); }
 .snap .pic { aspect-ratio: 4 / 5; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 12px; }
 .snap img { display: block; width: 100%; height: auto; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
+.photos .snap.wide { grid-column: 1 / -1; transform: rotate(-0.6deg); }
+.snap.wide img { aspect-ratio: 5 / 3; }
 .snap:nth-child(4n+1) .pic { background: var(--peach); }
 .snap:nth-child(4n+2) .pic { background: var(--sky); }
 .snap:nth-child(4n+3) .pic { background: var(--mint); }
@@ -168,7 +170,8 @@ footer .heart { color: var(--berry); }
         <figure class="snap"><img src="photos/12-preschool.jpg" alt="Close-up of Livia grinning" width="305" height="381" loading="lazy" decoding="async"><figcaption>Big grin</figcaption></figure>
         <figure class="snap"><img src="photos/13-park.jpg" alt="Livia standing on the grass in a floral dress and straw hat" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Straw hat season</figcaption></figure>
         <figure class="snap"><img src="photos/14-jetty.jpg" alt="Livia running along a wooden jetty by the water" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Summer on the jetty</figcaption></figure>
-        <figure class="snap"><img src="photos/15-two.jpg" alt="Livia holding a big silver number 2 balloon" width="853" height="1067" loading="lazy" decoding="async"><figcaption>Two!</figcaption></figure>
+        <figure class="snap wide"><img src="photos/15-salen-class.jpg" alt="Group photo of the Sälen class: toddlers sitting in a row with four teachers behind them" width="1600" height="960" loading="lazy" decoding="async"><figcaption>The Sälen class at kindergarten</figcaption></figure>
+        <figure class="snap"><img src="photos/16-two.jpg" alt="Livia holding a big silver number 2 balloon" width="853" height="1067" loading="lazy" decoding="async"><figcaption>Two!</figcaption></figure>
       </div>
     </div>
   </section>
