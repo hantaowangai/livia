@@ -79,7 +79,7 @@ section { padding: 60px 0; position: relative; }
 .snap:nth-child(3n) { transform: rotate(-1deg); }
 .snap::before { content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 22px; margin-left: -37px; background: var(--sun); opacity: 0.85; border-radius: 3px; transform: rotate(-3deg); }
 .snap .pic { aspect-ratio: 4 / 5; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 12px; }
-.snap img { display: block; width: 100%; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
+.snap img { display: block; width: 100%; height: auto; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
 .snap:nth-child(4n+1) .pic { background: var(--peach); }
 .snap:nth-child(4n+2) .pic { background: var(--sky); }
 .snap:nth-child(4n+3) .pic { background: var(--mint); }
@@ -152,14 +152,23 @@ footer .heart { color: var(--berry); }
   <section id="photos">
     <div class="wrap">
       <div class="title"><span class="dot" style="background:var(--peach)">1</span><h2>Photos</h2></div>
-      <p class="lead">Favourite pictures, taped into the album one by one. <span class="todo">Photos to be added</span></p>
+      <p class="lead">Favourite pictures, taped into the album one by one.</p>
       <div class="photos">
-        <figure class="snap"><div class="pic"><span class="todo">Photo 1</span></div><figcaption>Caption goes here</figcaption></figure>
-        <figure class="snap"><div class="pic"><span class="todo">Photo 2</span></div><figcaption>Caption goes here</figcaption></figure>
-        <figure class="snap"><div class="pic"><span class="todo">Photo 3</span></div><figcaption>Caption goes here</figcaption></figure>
-        <figure class="snap"><div class="pic"><span class="todo">Photo 4</span></div><figcaption>Caption goes here</figcaption></figure>
-        <figure class="snap"><div class="pic"><span class="todo">Photo 5</span></div><figcaption>Caption goes here</figcaption></figure>
-        <figure class="snap"><div class="pic"><span class="todo">Photo 6</span></div><figcaption>Caption goes here</figcaption></figure>
+        <figure class="snap"><img src="photos/01-newborn.jpg" alt="Newborn Livia with her eyes closed" width="757" height="947" loading="lazy" decoding="async"><figcaption>Hello, world</figcaption></figure>
+        <figure class="snap"><img src="photos/02-one-month.jpg" alt="Livia lying on a cushion under a wooden sign that says 1 Month" width="960" height="1200" loading="lazy" decoding="async"><figcaption>One month</figcaption></figure>
+        <figure class="snap"><img src="photos/03-bunny.jpg" alt="Livia smiling in a grey knitted suit with bunny ears" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Little bunny</figcaption></figure>
+        <figure class="snap"><img src="photos/04-hundred-days.jpg" alt="Livia in a bouncer under silver 100 balloons, with the cat on a chair" width="960" height="1200" loading="lazy" decoding="async"><figcaption>100 days</figcaption></figure>
+        <figure class="snap"><img src="photos/05-tummy-time.jpg" alt="Livia on her tummy on a rug in a yellow outfit" width="810" height="1012" loading="lazy" decoding="async"><figcaption>Tummy time</figcaption></figure>
+        <figure class="snap"><img src="photos/06-stripes.jpg" alt="Livia in a striped dress and matching hat on a white bed" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Rainbow stripes</figcaption></figure>
+        <figure class="snap"><img src="photos/07-seven-months.jpg" alt="Livia in a high chair behind a strawberry cake" width="599" height="749" loading="lazy" decoding="async"><figcaption>Seven months, with cake</figcaption></figure>
+        <figure class="snap"><img src="photos/08-sitting.jpg" alt="Livia sitting on a blanket in a checked dress with a flower hair clip" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Sitting up</figcaption></figure>
+        <figure class="snap"><img src="photos/09-playroom.jpg" alt="Livia sitting in a red soft ring in a playroom" width="746" height="932" loading="lazy" decoding="async"><figcaption>Strawberry top</figcaption></figure>
+        <figure class="snap"><img src="photos/10-birthday.jpg" alt="Livia in a tulle dress with sequin bows, with a drawn-on crown" width="960" height="1200" loading="lazy" decoding="async"><figcaption>First birthday</figcaption></figure>
+        <figure class="snap"><img src="photos/11-hug.jpg" alt="Close-up of Livia smiling in a camouflage jacket" width="363" height="453" loading="lazy" decoding="async"><figcaption>Cheeky smile</figcaption></figure>
+        <figure class="snap"><img src="photos/12-preschool.jpg" alt="Close-up of Livia grinning" width="305" height="381" loading="lazy" decoding="async"><figcaption>Big grin</figcaption></figure>
+        <figure class="snap"><img src="photos/13-park.jpg" alt="Livia standing on the grass in a floral dress and straw hat" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Straw hat season</figcaption></figure>
+        <figure class="snap"><img src="photos/14-jetty.jpg" alt="Livia running along a wooden jetty by the water" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Summer on the jetty</figcaption></figure>
+        <figure class="snap"><img src="photos/15-two.jpg" alt="Livia holding a big silver number 2 balloon" width="853" height="1067" loading="lazy" decoding="async"><figcaption>Two!</figcaption></figure>
       </div>
     </div>
   </section>
