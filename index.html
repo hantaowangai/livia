@@ -60,7 +60,9 @@ a { color: inherit; }
 .jump a { font-family: var(--display); font-weight: 700; text-decoration: none; padding: 10px 22px; border-radius: 999px; background: var(--card); box-shadow: 0 4px 0 rgba(61, 48, 80, 0.14); transition: transform .15s; }
 .jump a:nth-child(1) { background: var(--peach); }
 .jump a:nth-child(2) { background: var(--sky); }
-.jump a:nth-child(3) { background: var(--lilac); }
+.jump a:nth-child(3) { background: var(--mint); }
+.jump a:nth-child(4) { background: var(--sun); }
+.jump a:nth-child(5) { background: var(--lilac); }
 .jump a:hover { transform: translateY(-3px) rotate(-2deg); }
 
 /* Sections */
@@ -103,6 +105,39 @@ section { padding: 60px 0; position: relative; }
 .note h3 { font-weight: 700; font-size: 1.45rem; margin: 2px 0 4px; }
 .note p { color: var(--soft-ink); }
 
+/* Right now */
+.snaps { display: grid; gap: 30px; }
+.shot { background: var(--card); border-radius: 30px; padding: 26px 28px 30px; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.08); }
+.shot-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.age { font-family: var(--display); font-weight: 800; font-size: 1.15rem; background: var(--sun); padding: 4px 18px; border-radius: 999px; transform: rotate(-2deg); }
+.shot-head h3 { font-weight: 700; font-size: 1.5rem; }
+.shot-head .src { color: var(--soft-ink); font-size: 0.95rem; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.fact { border-radius: 20px; padding: 14px 18px 16px; }
+.fact:nth-child(4n+1) { background: var(--peach); }
+.fact:nth-child(4n+2) { background: var(--sky); }
+.fact:nth-child(4n+3) { background: var(--mint); }
+.fact:nth-child(4n) { background: var(--lilac); }
+.fact dt { font-weight: 800; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; margin-bottom: 2px; }
+.fact dd { margin: 0; font-weight: 600; line-height: 1.45; }
+.facts.blank .fact { background: none; border: 2px dashed var(--rule, #e6d6c8); }
+.facts.blank dd { color: var(--soft-ink); font-weight: 400; font-style: italic; }
+
+/* Words */
+.words { background: #fdebdc; }
+.said { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 860px; }
+.bubble { background: var(--card); border-radius: 26px 26px 26px 6px; padding: 18px 22px 20px; box-shadow: 0 5px 14px rgba(61, 48, 80, 0.07); }
+.bubble:nth-child(even) { border-radius: 26px 26px 6px 26px; }
+.bubble .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
+.bubble .word { font-family: var(--display); font-weight: 800; font-size: 2rem; line-height: 1.15; margin: 2px 0 4px; }
+.bubble p { color: var(--soft-ink); }
+.bubble p.word { color: var(--ink); }
+.bubble.wide { grid-column: 1 / -1; }
+.bubble.more { background: none; box-shadow: none; border: 2px dashed #e6c9b6; color: var(--soft-ink); font-style: italic; display: grid; place-items: center; text-align: center; min-height: 110px; }
+.knows { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.knows li { background: var(--paper); border-radius: 999px; padding: 6px 16px; font-size: 0.98rem; }
+.knows b { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", var(--body); font-weight: 700; margin-right: 6px; }
+
 /* Letters */
 .letters { background: #fdebdc; padding-bottom: 80px; }
 .pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
@@ -132,6 +167,10 @@ footer .heart { color: var(--berry); }
   .hero { padding: 48px 0 64px; }
   .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
   .pages { grid-template-columns: 1fr; }
+  .facts { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .fact { padding: 12px 14px 14px; }
+  .shot { padding: 22px 16px 22px; border-radius: 24px; }
+  .said { grid-template-columns: 1fr; }
   .b3 { right: 2%; top: -20px; width: 70px; height: 70px; }
   .b4 { left: -50px; width: 110px; height: 110px; }
   .b1 { width: 150px; height: 150px; left: -70px; top: 10px; }
@@ -154,17 +193,53 @@ footer .heart { color: var(--berry); }
     <h1 aria-label="Livia"><span>L</span><span>i</span><span>v</span><span>i</span><span>a</span></h1>
     <p class="sub">Two years old, and this is her little corner of the internet.</p>
     <nav class="jump" aria-label="Sections">
+      <a href="#now">Right now</a>
       <a href="#photos">Photos</a>
       <a href="#moments">Big moments</a>
+      <a href="#words">Things she says</a>
       <a href="#letters">Letters</a>
     </nav>
   </div>
 </header>
 
 <main>
+  <section id="now">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--sun)">1</span><h2>Livia right now</h2></div>
+      <p class="lead">Who she is at each age: what she loves, how she moves, what makes her laugh. A new card is added as she grows.</p>
+      <div class="snaps">
+        <article class="shot">
+          <div class="shot-head"><span class="age">Age 2</span><h3>Two years old</h3><span class="todo">To be filled in</span></div>
+          <dl class="facts blank">
+            <div class="fact"><dt>Favourite food</dt><dd>To add</dd></div>
+            <div class="fact"><dt>Favourite toy</dt><dd>To add</dd></div>
+            <div class="fact"><dt>Favourite song or book</dt><dd>To add</dd></div>
+            <div class="fact"><dt>Says most often</dt><dd>To add</dd></div>
+            <div class="fact"><dt>Laughs at</dt><dd>To add</dd></div>
+            <div class="fact"><dt>Will not do</dt><dd>To add</dd></div>
+          </dl>
+        </article>
+        <article class="shot">
+          <div class="shot-head"><span class="age" style="background:var(--sky)">Age 1</span><h3>One year and one month</h3><span class="src">December 2025, from Dad&rsquo;s letter</span></div>
+          <dl class="facts">
+            <div class="fact"><dt>Character</dt><dd>Lively and curious. Everything new gets touched, then tasted.</dd></div>
+            <div class="fact"><dt>With new people</dt><dd>Careful. She watches for a while before she joins in.</dd></div>
+            <div class="fact"><dt>Getting around</dt><dd>Crawls so fast she is the little whirlwind of the house. Stands alone for 2 to 3 seconds.</dd></div>
+            <div class="fact"><dt>Loves</dt><dd>Walking while holding both of Dad&rsquo;s hands, and pushing the little stool around.</dd></div>
+            <div class="fact"><dt>Laughs at</dt><dd>Things Dad does not find funny at all. The obvious jokes only get a smile.</dd></div>
+            <div class="fact"><dt>At the table</dt><dd>Opens wide and says &ldquo;kakaka&rdquo; when she wants what Mum and Dad are eating.</dd></div>
+            <div class="fact"><dt>Party trick</dt><dd>Spreads both hands when someone says &ldquo;all gone&rdquo;. Claps and waves back.</dd></div>
+            <div class="fact"><dt>Hands</dt><dd>Pinching, snapping, knocking, grabbing. The right hand is a little quicker.</dd></div>
+            <div class="fact"><dt>Bedtime</dt><dd>Rubs her eyes and holds on to Mum&rsquo;s clothes.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="photos">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--peach)">1</span><h2>Photos</h2></div>
+      <div class="title"><span class="dot" style="background:var(--peach)">2</span><h2>Photos</h2></div>
       <p class="lead">Favourite pictures, taped into the album one by one.</p>
       <div class="photos">
         <figure class="snap"><img src="photos/01-newborn.jpg" alt="Newborn Livia with her eyes closed" width="757" height="947" loading="lazy" decoding="async"><figcaption>Hello, world</figcaption></figure>
@@ -190,7 +265,7 @@ footer .heart { color: var(--berry); }
 
   <section id="moments" class="moments">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--sky)">2</span><h2>Big moments</h2></div>
+      <div class="title"><span class="dot" style="background:var(--sky)">3</span><h2>Big moments</h2></div>
       <p class="lead">The firsts worth remembering, in the order they happened.</p>
       <ol class="path">
         <li class="step"><span class="badge">1</span><div class="note"><p class="when">8 November 2024</p><h3>The day she arrived</h3><p>Livia was born at 18:18.</p></div></li>
@@ -202,9 +277,32 @@ footer .heart { color: var(--berry); }
     </div>
   </section>
 
+  <section id="words" class="words">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--mint)">4</span><h2>Things she says</h2></div>
+      <p class="lead">First words, her own inventions, and the things she understood before she could say them.</p>
+      <div class="said">
+        <article class="bubble"><p class="when">27 July 2025</p><p class="word">&ldquo;Mama&rdquo;</p><p>Her first word.</p></article>
+        <article class="bubble"><p class="when">December 2025</p><p class="word">&ldquo;kakaka&rdquo;</p><p>Her own word, said with a wide open mouth. It means: I want to try what you are eating.</p></article>
+        <article class="bubble wide"><p class="when">December 2025 &middot; 13 months</p><p class="word" style="font-size:1.5rem">Words she understood</p><p>Not saying them yet, but she knew exactly what they meant.</p>
+          <ul class="knows">
+            <li><b lang="zh-Hans">过来</b>come here</li>
+            <li><b lang="zh-Hans">不要吃</b>don&rsquo;t eat that</li>
+            <li><b lang="zh-Hans">给爸爸</b>give it to Dad</li>
+            <li><b lang="zh-Hans">走路</b>walk</li>
+            <li><b lang="zh-Hans">灯在哪</b>where is the light?</li>
+            <li><b lang="zh-Hans">亲亲</b>kiss (lately on strike)</li>
+            <li><b lang="zh-Hans">没有了</b>all gone (she spreads both hands)</li>
+          </ul>
+        </article>
+        <div class="bubble more wide">New words and funny sentences get added here.</div>
+      </div>
+    </div>
+  </section>
+
   <section id="letters" class="letters">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--lilac)">3</span><h2>Letters to Livia</h2></div>
+      <div class="title"><span class="dot" style="background:var(--lilac)">5</span><h2>Letters to Livia</h2></div>
       <p class="lead">Notes for her to read when she is older.</p>
       <div class="pages">
         <article class="letter long" lang="zh-Hans">
