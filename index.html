@@ -120,6 +120,9 @@ section { padding: 60px 0; position: relative; }
 .fact:nth-child(4n) { background: var(--lilac); }
 .fact dt { font-weight: 800; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; margin-bottom: 2px; }
 .fact dd { margin: 0; font-weight: 600; line-height: 1.45; }
+.fact.wide { grid-column: span 2; }
+.fact .knows { margin-top: 6px; }
+.fact .knows li { background: rgba(255,255,255,0.75); font-weight: 400; }
 .facts.blank .fact { background: none; border: 2px dashed var(--rule, #e6d6c8); }
 .facts.blank dd { color: var(--soft-ink); font-weight: 400; font-style: italic; }
 
@@ -209,14 +212,20 @@ footer .heart { color: var(--berry); }
       <p class="lead">Who she is at each age: what she loves, how she moves, what makes her laugh. A new card is added as she grows.</p>
       <div class="snaps">
         <article class="shot">
-          <div class="shot-head"><span class="age">Age 2</span><h3>Two years old</h3><span class="todo">To be filled in</span></div>
-          <dl class="facts blank">
-            <div class="fact"><dt>Favourite food</dt><dd>To add</dd></div>
-            <div class="fact"><dt>Favourite toy</dt><dd>To add</dd></div>
-            <div class="fact"><dt>Favourite song or book</dt><dd>To add</dd></div>
-            <div class="fact"><dt>Says most often</dt><dd>To add</dd></div>
-            <div class="fact"><dt>Laughs at</dt><dd>To add</dd></div>
-            <div class="fact"><dt>Will not do</dt><dd>To add</dd></div>
+          <div class="shot-head"><span class="age">Age 2</span><h3>Two years old</h3></div>
+          <dl class="facts">
+            <div class="fact"><dt>Favourite food</dt><dd>Dumplings, french fries, noodles, butter, leverpastej and cookies.</dd></div>
+            <div class="fact"><dt>Favourite toys</dt><dd>Building blocks, Nalle, Rummikub and the vacuum cleaner.</dd></div>
+            <div class="fact"><dt>Favourite songs</dt><dd>Twinkle, Twinkle, Little Star and Pippi Longstocking.</dd></div>
+            <div class="fact"><dt>Favourite books</dt><dd>The Julia series, Pippi Longstocking and Babblarna.</dd></div>
+            <div class="fact wide"><dt>Says most often</dt><dd><ul class="knows">
+              <li><b>Ramla</b>fall</li>
+              <li><b>Pappa sitta</b>Dad, sit</li>
+              <li><b>Apa</b>monkey</li>
+              <li><b lang="zh-Hans">烫</b>hot</li>
+              <li><b lang="zh-Hans">没有啦</b>all gone</li>
+              <li><b lang="zh-Hans">好啦</b>all done</li>
+            </ul></dd></div>
           </dl>
         </article>
         <article class="shot">
