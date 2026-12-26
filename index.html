@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livia's little world</title>
-<meta name="claude:search" content="A family page for a two-year-old called Livia, with a photo gallery, a timeline of milestones and letters written to her. Soft pastel, playful design with rounded shapes and tilted photo frames. The photos, milestones and letters are placeholders waiting for real content. Also a baby book or family album page.">
+<meta name="claude:search" content="A family page for a two-year-old called Livia, with a photo gallery, a timeline of milestones and letters written to her. Soft pastel, playful design with rounded shapes and tilted photo frames. Also a baby book or family album page.">
 <meta name="robots" content="noindex, nofollow, noimageindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,6 +111,17 @@ section { padding: 60px 0; position: relative; }
 .letter h3 { font-weight: 700; font-size: 1.5rem; margin: 2px 0 10px; }
 .letter p { color: var(--soft-ink); }
 .letter p + p { margin-top: 10px; }
+.letter.long { grid-column: 1 / -1; padding: 36px 44px 34px 56px; }
+.letter[lang^="zh"] { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", var(--body); line-height: 1.85; }
+.letter[lang^="zh"] h3, .letter[lang^="zh"] h4, .letter[lang^="zh"] h5, .letter[lang^="zh"] .sign { font-family: inherit; }
+.letter h4 { font-size: 1.2rem; font-weight: 700; margin: 30px 0 10px; }
+.letter h5 { font-size: 1.02rem; font-weight: 700; margin: 20px 0 6px; }
+.letter ul { list-style: disc; color: var(--soft-ink); padding-left: 1.3em; margin: 8px 0 12px; }
+.letter li::marker { color: #f6b6c1; }
+.letter li + li { margin-top: 6px; }
+.letter li ul { list-style: circle; margin: 4px 0 0; }
+.letter > * { max-width: 46em; }
+@media (max-width: 720px) { .letter.long { padding: 26px 20px 24px 40px; } }
 .letter .sign { font-family: var(--display); font-weight: 700; color: var(--ink); margin-top: 14px; }
 
 footer { text-align: center; padding: 34px 22px 46px; color: var(--soft-ink); font-size: 0.95rem; }
@@ -194,10 +205,67 @@ footer .heart { color: var(--berry); }
   <section id="letters" class="letters">
     <div class="wrap">
       <div class="title"><span class="dot" style="background:var(--lilac)">3</span><h2>Letters to Livia</h2></div>
-      <p class="lead">Notes for her to read when she is older. <span class="todo">Examples, to be replaced</span></p>
+      <p class="lead">Notes for her to read when she is older.</p>
       <div class="pages">
-        <article class="letter"><p class="when">Date to add</p><h3>Dear Livia,</h3><p>Your first letter goes here. Write it the way you would say it to her.</p><p class="sign">Signed by whoever wrote it</p></article>
-        <article class="letter"><p class="when">Date to add</p><h3>Dear Livia,</h3><p>A second letter goes here. New ones are added at the top as she grows.</p><p class="sign">Signed by whoever wrote it</p></article>
+        <article class="letter long" lang="zh-Hans">
+          <p class="when">2025年12月9日</p>
+          <h3>亲爱的丫丫：</h3>
+          <p>一转眼，你已经一岁零一个月了。不知道在煎熬了10多个小时的飞行，时差紊乱，接触新环境的你，有没有吃上生日蛋糕。过去的三个多月，是爸爸全心全意带你、陪伴你、了解你的珍贵日子。虽然你还不会说话，不明事理，但爸爸知道，你用你的眼神、动作和哭笑声，一点一点告诉我你在慢慢长大、慢慢认识这个世界。</p>
+          <h4>🍼 过去三个月的日常</h4>
+          <p>这三个月，我们一起经历了许多第一次、许多困难和挑战，也有许多甜蜜的瞬间：</p>
+          <ul>
+            <li>早晨醒来，你会在床上翻滚，用明亮的眼睛找爸爸妈妈，被你发现的那一刻，你的小脸就会瞬间绽开笑容。那是爸爸每天最期待的画面。</li>
+            <li>喂奶、吃辅食、擦手、擦嘴、换纸尿裤、洗澡、换衣服——这些琐碎的事情爸爸一开始笨手笨脚，但是你从来不嫌弃，只会睁大眼睛看着我，好像在鼓励我继续努力。</li>
+            <li>你开始越来越会表达需求，想抱抱时会张开手、有分享欲时会递给我玩具、吃饱了会转头不再张嘴。爸爸看到你的小动作越来越清楚，心里很骄傲。</li>
+            <li>我们一起逛超市、散步、晒太阳，从每天的三小觉到两小觉到一小觉。爸爸知道，每一次你的酣睡，都把全部的信任交给了我。爸爸希望是全世界最好的婴儿车司机。</li>
+            <li>有时你情绪不太好，哭得特别大声，但只要爸爸抱着你、轻轻拍你背，你就会慢慢安静下来。你让爸爸知道，被需要，其实也是一种幸福。</li>
+            <li>晚上哄你睡觉，是最具挑战的时刻。如果妈妈不在，你一定会哭闹着找妈妈。有时候你哭累了，会抱着我睡着，但大部分时候爸爸不想你哭太久，会抱你进婴儿车出门遛睡。每次看到你带着眼泪入睡，爸爸只能怪自己没有本事和耐心。希望你不要责备爸爸。</li>
+          </ul>
+          <p>因为爸爸也在学习怎么当爸爸，而你，是我最好的老师。</p>
+          <h4>🌟 宝宝的性格与行为特征</h4>
+          <p>通过每天的相处，爸爸慢慢认识了一个独一无二的你。我的丫丫，大概是这样的：</p>
+          <h5>🌈 性格特征</h5>
+          <ul>
+            <li>活泼好奇：看到任何新东西都会伸手摸摸，放嘴里尝尝，眼神会像小探照灯一样亮起来。</li>
+            <li>谨慎小心，安全意识强：面对陌生人或新环境，会先观察一会儿再行动。对未知的事物很谨慎，在自己能控制的范围内，会谨慎行事，逐步试探。</li>
+            <li>黏人但温柔：喜欢依靠爸爸妈妈，一定要有信任的人在身边。不会“撒手没”，经常哭闹的时候抱一会就好了。</li>
+            <li>笑点很高且奇怪：普通的好玩的只会微笑，爸爸觉得没啥意思的她反而有时候哈哈大笑。在外相对更为淡定，外人都觉得她性格稳定。</li>
+          </ul>
+          <h5>🧠 认知与探索</h5>
+          <ul>
+            <li>喜欢研究东西怎么“工作”，会翻、敲、拆开、对比。专注的时候不会轻易被打断。</li>
+            <li>越来越会模仿，比如看到大人拍手你也拍，看大人招手你也会跟着招。大人说“没有了”，你一定会摊开双手。</li>
+            <li>能理解一些常见指令，比如“过来”、“不要吃”、“给爸爸”、“走路”、“灯在哪”、“亲亲”（最近好像又不亲了）等。</li>
+          </ul>
+          <h5>💪 动作发展</h5>
+          <ul>
+            <li>爬得非常快，是家里的小疾风。</li>
+            <li>扶着站稳了，可以独立站2-3秒。酷爱被爸爸牵着双手走。喜欢推小凳子走。酷爱推幼儿园里的小车但是不爱推家里的小车。</li>
+            <li>手指越来越灵活，喜欢用捏、掰、敲、抓等方式探索世界。右手比左手灵敏一些。</li>
+          </ul>
+          <h5>🗣️ 语言表达</h5>
+          <ul>
+            <li>虽然还不会说很多词，但已经会：
+              <ul>
+                <li>咿咿呀呀回应</li>
+                <li>指物表达需求</li>
+                <li>用声音表达喜怒哀乐</li>
+              </ul>
+            </li>
+          </ul>
+          <h5>🧸 生活习惯</h5>
+          <ul>
+            <li>喜欢有规律的作息</li>
+            <li>吃喜欢的东西时兴趣浓厚，会认真抓住每一口食物研究。吃普通的东西最近开始喜欢玩东西，不太专心。对爸妈吃的东西兴趣极其浓厚，张大嘴巴发出“kakaka”的声音以示想要尝试。</li>
+            <li>睡觉前喜欢揉眼睛、抓着妈妈的衣服寻求安全感。</li>
+          </ul>
+          <h4>❤️ 写在最后的话</h4>
+          <p>丫丫，爸爸想告诉你：</p>
+          <p>过去三个月，爸爸虽然很累，但比累更多的是幸福。因为你每一天都在长大，每一个小小进步都能让爸爸觉得世界变得更亮一些。</p>
+          <p>谢谢你来到我们家，让爸爸有机会成为一个更耐心、更坚强、更温柔的人。</p>
+          <p>爸爸会继续努力学习怎么当一个好爸爸，也会继续陪你长大，一起经历四季的更迭、尝试新的冒险。</p>
+          <p class="sign">永远爱你的<br>爸爸</p>
+        </article>
       </div>
     </div>
   </section>
