@@ -104,6 +104,9 @@ section { padding: 60px 0; position: relative; }
 .note .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
 .note h3 { font-weight: 700; font-size: 1.45rem; margin: 2px 0 4px; }
 .note p { color: var(--soft-ink); }
+.film { margin-top: 14px; }
+.film video { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; background: #1d1826; }
+.film figcaption { color: var(--soft-ink); font-size: 0.92rem; margin-top: 8px; max-width: 34ch; }
 
 /* Right now */
 .snaps { display: grid; gap: 30px; }
@@ -282,7 +285,8 @@ footer .heart { color: var(--berry); }
       <p class="lead">The firsts worth remembering, in the order they happened.</p>
       <ol class="path">
         <li class="step"><span class="badge">1</span><div class="note"><p class="when">6 May 2024</p><h3>First scan</h3><p>Week 13+0 of the pregnancy. Heart rate 150 beats a minute, 7.3 cm long, head 2.3 cm across. Due date: 10 November 2024.</p></div></li>
-        <li class="step"><span class="badge">2</span><div class="note"><p class="when">8 November 2024</p><h3>The day she arrived</h3><p>Livia was born at 18:18.</p></div></li>
+        <li class="step"><span class="badge">2</span><div class="note"><p class="when">8 November 2024</p><h3>The day she arrived</h3><p>Livia was born at 18:18.</p>
+          <figure class="film"><video controls playsinline preload="none" poster="video/first-day-poster.jpg" width="540" height="960"><source src="video/first-day.mp4" type="video/mp4">Your browser cannot play this video. <a href="video/first-day.mp4">Download it instead.</a></video><figcaption>A short film: from the delivery room on 7 November to Livia&rsquo;s first day. In Chinese, 3&nbsp;min&nbsp;42.</figcaption></figure></div></li>
         <li class="step"><span class="badge">3</span><div class="note"><p class="when">16 November 2024</p><h3>First smile</h3><p>Eight days old, and already smiling.</p></div></li>
         <li class="step"><span class="badge">4</span><div class="note"><p class="when">27 July 2025</p><h3>First word</h3><p>“Mama”.</p></div></li>
         <li class="step"><span class="badge">5</span><div class="note"><p class="when">18 December 2025</p><h3>First step</h3><p>Her very first step on her own.</p></div></li>
