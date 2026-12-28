@@ -84,6 +84,8 @@ section { padding: 60px 0; position: relative; }
 .snap img { display: block; width: 100%; height: auto; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
 .photos .snap.wide { grid-column: 1 / -1; transform: rotate(-0.6deg); }
 .snap.wide img { aspect-ratio: 5 / 3; }
+.photos .snap.duo { grid-column: span 2; align-self: start; }
+.snap.duo img { aspect-ratio: 4 / 3; }
 .snap:nth-child(4n+1) .pic { background: var(--peach); }
 .snap:nth-child(4n+2) .pic { background: var(--sky); }
 .snap:nth-child(4n+3) .pic { background: var(--mint); }
@@ -290,7 +292,7 @@ footer .heart { color: var(--berry); }
         <figure class="snap"><img src="photos/18-dinner.jpg" alt="Livia in big sunglasses on a woman’s lap at a restaurant table" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Sunglasses at Julbord</figcaption></figure>
         <figure class="snap"><img src="photos/19-red-car.jpg" alt="Livia laughing on a red ride-on toy car" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Beep beep</figcaption></figure>
         <figure class="snap"><img src="photos/20-red-cardigan.jpg" alt="Livia standing in a red cardigan and checked dress, smiling over her shoulder" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Pippi show at Junibacken</figcaption></figure>
-        <figure class="snap"><img src="photos/sofa.jpg" alt="Livia standing on a sofa in a striped top, laughing" width="704" height="879" loading="lazy" decoding="async"><figcaption>Sofa party</figcaption></figure>
+        <figure class="snap duo"><img src="photos/sofa.jpg" alt="Livia in a striped top and a curly-haired girl standing side by side on a sofa" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Sofa party</figcaption></figure>
       </div>
     </div>
   </section>
