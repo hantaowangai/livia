@@ -113,6 +113,7 @@ section { padding: 60px 0; position: relative; }
 .film figcaption { color: var(--soft-ink); font-size: 0.92rem; margin-top: 8px; max-width: 34ch; }
 
 /* Right now */
+#now { background: #fdebdc; }
 .snaps { display: grid; gap: 30px; }
 .shot { background: var(--card); border-radius: 30px; padding: 26px 28px 30px; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.08); }
 .shot-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
@@ -203,59 +204,19 @@ footer .heart { color: var(--berry); }
     <h1 aria-label="Livia"><span>L</span><span>i</span><span>v</span><span>i</span><span>a</span></h1>
     <p class="sub">Two years old, and this is her little corner of the internet.</p>
     <nav class="jump" aria-label="Sections">
-      <a href="#now">Right now</a>
       <a href="#photos">Photos</a>
       <a href="#moments">Big moments</a>
       <a href="#words">Things she says</a>
+      <a href="#now">Right now</a>
       <a href="#letters">Letters</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section id="now">
-    <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--sun)">1</span><h2>Livia right now</h2></div>
-      <p class="lead">Who she is at each age: what she loves, how she moves, what makes her laugh. A new card is added as she grows.</p>
-      <div class="snaps">
-        <article class="shot">
-          <div class="shot-head"><span class="age">Age 2</span><h3>Two years old</h3></div>
-          <dl class="facts">
-            <div class="fact"><dt>Favourite food</dt><dd>Dumplings, french fries, noodles, butter, leverpastej and cookies.</dd></div>
-            <div class="fact"><dt>Favourite toys</dt><dd>Building blocks, Nalle, Rummikub and the vacuum cleaner.</dd></div>
-            <div class="fact"><dt>Favourite songs</dt><dd>Twinkle, Twinkle, Little Star and Pippi Longstocking.</dd></div>
-            <div class="fact"><dt>Favourite books</dt><dd>The Julia series, Pippi Longstocking and Babblarna.</dd></div>
-            <div class="fact wide"><dt>Says most often</dt><dd><ul class="knows">
-              <li><b>Ramla</b>fall</li>
-              <li><b>Pappa sitta</b>Dad, sit</li>
-              <li><b>Apa</b>monkey</li>
-              <li><b lang="zh-Hans">烫</b>hot</li>
-              <li><b lang="zh-Hans">没有啦</b>all gone</li>
-              <li><b lang="zh-Hans">好啦</b>all done</li>
-            </ul></dd></div>
-          </dl>
-        </article>
-        <article class="shot">
-          <div class="shot-head"><span class="age" style="background:var(--sky)">Age 1</span><h3>One year and one month</h3><span class="src">December 2025, from Dad&rsquo;s letter</span></div>
-          <dl class="facts">
-            <div class="fact"><dt>Character</dt><dd>Lively and curious. Everything new gets touched, then tasted.</dd></div>
-            <div class="fact"><dt>With new people</dt><dd>Careful. She watches for a while before she joins in.</dd></div>
-            <div class="fact"><dt>Getting around</dt><dd>Crawls so fast she is the little whirlwind of the house. Stands alone for 2 to 3 seconds.</dd></div>
-            <div class="fact"><dt>Loves</dt><dd>Walking while holding both of Dad&rsquo;s hands, and pushing the little stool around.</dd></div>
-            <div class="fact"><dt>Laughs at</dt><dd>Things Dad does not find funny at all. The obvious jokes only get a smile.</dd></div>
-            <div class="fact"><dt>At the table</dt><dd>Opens wide and says &ldquo;kakaka&rdquo; when she wants what Mum and Dad are eating.</dd></div>
-            <div class="fact"><dt>Party trick</dt><dd>Spreads both hands when someone says &ldquo;all gone&rdquo;. Claps and waves back.</dd></div>
-            <div class="fact"><dt>Hands</dt><dd>Pinching, snapping, knocking, grabbing. The right hand is a little quicker.</dd></div>
-            <div class="fact"><dt>Bedtime</dt><dd>Rubs her eyes and holds on to Mum&rsquo;s clothes.</dd></div>
-          </dl>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section id="photos">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--peach)">2</span><h2>Photos</h2></div>
+      <div class="title"><span class="dot" style="background:var(--peach)">1</span><h2>Photos</h2></div>
       <p class="lead">Favourite pictures, taped into the album one by one.</p>
       <div class="photos">
         <figure class="snap"><img src="photos/00-ultrasound.jpg" alt="Ultrasound scan of Livia at 13 weeks, lying on her back in profile" width="581" height="726" loading="lazy" decoding="async"><figcaption>First picture, week 13</figcaption></figure>
@@ -300,7 +261,7 @@ footer .heart { color: var(--berry); }
 
   <section id="moments" class="moments">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--sky)">3</span><h2>Big moments</h2></div>
+      <div class="title"><span class="dot" style="background:var(--sky)">2</span><h2>Big moments</h2></div>
       <p class="lead">The firsts worth remembering, in the order they happened.</p>
       <ol class="path">
         <li class="step"><span class="badge">1</span><div class="note"><p class="when">6 May 2024</p><h3>First scan</h3><p>Week 13+0 of the pregnancy. Heart rate 150 beats a minute, 7.3 cm long, head 2.3 cm across. Due date: 10 November 2024.</p>
@@ -321,7 +282,7 @@ footer .heart { color: var(--berry); }
 
   <section id="words" class="words">
     <div class="wrap">
-      <div class="title"><span class="dot" style="background:var(--mint)">4</span><h2>Things she says</h2></div>
+      <div class="title"><span class="dot" style="background:var(--mint)">3</span><h2>Things she says</h2></div>
       <p class="lead">First words, her own inventions, and the things she understood before she could say them.</p>
       <div class="said">
         <article class="bubble"><p class="when">27 July 2025</p><p class="word">&ldquo;Mama&rdquo;</p><p>Her first word.</p></article>
@@ -354,6 +315,46 @@ footer .heart { color: var(--berry); }
             <li><b lang="zh-Hans">开心</b>happy</li>
             <li><b lang="zh-Hans">难受</b>feeling unwell</li>
           </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="now">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--sun)">4</span><h2>Livia right now</h2></div>
+      <p class="lead">Who she is at each age: what she loves, how she moves, what makes her laugh. A new card is added as she grows.</p>
+      <div class="snaps">
+        <article class="shot">
+          <div class="shot-head"><span class="age">Age 2</span><h3>Two years old</h3></div>
+          <dl class="facts">
+            <div class="fact"><dt>Favourite food</dt><dd>Dumplings, french fries, noodles, butter, leverpastej and cookies.</dd></div>
+            <div class="fact"><dt>Favourite toys</dt><dd>Building blocks, Nalle, Rummikub and the vacuum cleaner.</dd></div>
+            <div class="fact"><dt>Favourite songs</dt><dd>Twinkle, Twinkle, Little Star and Pippi Longstocking.</dd></div>
+            <div class="fact"><dt>Favourite books</dt><dd>The Julia series, Pippi Longstocking and Babblarna.</dd></div>
+            <div class="fact wide"><dt>Says most often</dt><dd><ul class="knows">
+              <li><b>Ramla</b>fall</li>
+              <li><b>Pappa sitta</b>Dad, sit</li>
+              <li><b>Apa</b>monkey</li>
+              <li><b lang="zh-Hans">烫</b>hot</li>
+              <li><b lang="zh-Hans">没有啦</b>all gone</li>
+              <li><b lang="zh-Hans">好啦</b>all done</li>
+            </ul></dd></div>
+          </dl>
+        </article>
+        <article class="shot">
+          <div class="shot-head"><span class="age" style="background:var(--sky)">Age 1</span><h3>One year and one month</h3><span class="src">December 2025, from Dad&rsquo;s letter</span></div>
+          <dl class="facts">
+            <div class="fact"><dt>Character</dt><dd>Lively and curious. Everything new gets touched, then tasted.</dd></div>
+            <div class="fact"><dt>With new people</dt><dd>Careful. She watches for a while before she joins in.</dd></div>
+            <div class="fact"><dt>Getting around</dt><dd>Crawls so fast she is the little whirlwind of the house. Stands alone for 2 to 3 seconds.</dd></div>
+            <div class="fact"><dt>Loves</dt><dd>Walking while holding both of Dad&rsquo;s hands, and pushing the little stool around.</dd></div>
+            <div class="fact"><dt>Laughs at</dt><dd>Things Dad does not find funny at all. The obvious jokes only get a smile.</dd></div>
+            <div class="fact"><dt>At the table</dt><dd>Opens wide and says &ldquo;kakaka&rdquo; when she wants what Mum and Dad are eating.</dd></div>
+            <div class="fact"><dt>Party trick</dt><dd>Spreads both hands when someone says &ldquo;all gone&rdquo;. Claps and waves back.</dd></div>
+            <div class="fact"><dt>Hands</dt><dd>Pinching, snapping, knocking, grabbing. The right hand is a little quicker.</dd></div>
+            <div class="fact"><dt>Bedtime</dt><dd>Rubs her eyes and holds on to Mum&rsquo;s clothes.</dd></div>
+          </dl>
         </article>
       </div>
     </div>
