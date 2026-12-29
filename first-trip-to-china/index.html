@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livia's first trip to China</title>
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a scrapbook. Soft paper, pastel sticker blobs, photos taped on
+   at a slight tilt, and a wiggly path joining the milestones. One visual world,
+   so the page stays light in every theme. */
+:root {
+  --paper: #fff6ee;
+  --ink: #3d3050;
+  --soft-ink: #7a6c8c;
+  --peach: #ffd3bf;
+  --sky: #cbe7f6;
+  --mint: #cfeeda;
+  --lilac: #e3d8f8;
+  --sun: #ffe59a;
+  --berry: #e8607a;
+  --card: #ffffff;
+  --display: "Baloo 2", "Trebuchet MS", "Comic Sans MS", sans-serif;
+  --body: "Nunito", "Segoe UI", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; border-radius: 8px; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+
+/* Sections */
+section { padding: 60px 0; position: relative; }
+.title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.title .dot { width: 46px; height: 46px; border-radius: 50%; flex: none; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.3rem; }
+.title h2 { font-weight: 800; font-size: clamp(2rem, 6vw, 3rem); }
+.lead { color: var(--soft-ink); max-width: 52ch; margin-bottom: 34px; }
+.todo { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--soft-ink); border: 2px dashed currentColor; border-radius: 999px; padding: 2px 12px; }
+
+/* Photos */
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 28px; }
+.snap { background: var(--card); padding: 12px 12px 14px; border-radius: 14px; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.10); position: relative; }
+.snap:nth-child(3n+1) { transform: rotate(-2.5deg); }
+.snap:nth-child(3n+2) { transform: rotate(1.5deg) translateY(10px); }
+.snap:nth-child(3n) { transform: rotate(-1deg); }
+.snap::before { content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 22px; margin-left: -37px; background: var(--sun); opacity: 0.85; border-radius: 3px; transform: rotate(-3deg); }
+.snap .pic { aspect-ratio: 4 / 5; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 12px; }
+.snap img { display: block; width: 100%; height: auto; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; }
+.photos .snap.wide { grid-column: 1 / -1; transform: rotate(-0.6deg); }
+.snap.wide img { aspect-ratio: 5 / 3; }
+.photos .snap.duo { grid-column: span 2; align-self: start; }
+.snap.duo img { aspect-ratio: 4 / 3; }
+.snap:nth-child(4n+1) .pic { background: var(--peach); }
+.snap:nth-child(4n+2) .pic { background: var(--sky); }
+.snap:nth-child(4n+3) .pic { background: var(--mint); }
+.snap:nth-child(4n) .pic { background: var(--lilac); }
+.snap figcaption { font-family: var(--display); font-weight: 500; font-size: 1.05rem; text-align: center; margin-top: 8px; color: var(--soft-ink); }
+
+
+/* Trip page */
+.back { display: inline-block; font-family: var(--display); font-weight: 700; text-decoration: none; padding: 8px 20px; border-radius: 999px; background: var(--card); box-shadow: 0 4px 0 rgba(61, 48, 80, 0.14); }
+.top { padding: 28px 0 0; }
+.trip-hero { padding: 40px 0 30px; text-align: center; }
+.trip-hero .tag { display: inline-block; font-family: var(--display); font-weight: 700; background: var(--sun); padding: 4px 18px; border-radius: 999px; transform: rotate(-2deg); }
+.trip-hero h1 { font-weight: 800; font-size: clamp(2.6rem, 9vw, 5rem); margin-top: 14px; color: var(--berry); }
+.trip-hero .zh { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", var(--body); font-size: 1.3rem; color: var(--soft-ink); margin-top: 6px; }
+.route { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 8px; margin-top: 30px; font-family: var(--display); font-weight: 700; }
+.route li { padding: 8px 20px; border-radius: 999px; background: var(--card); box-shadow: 0 4px 0 rgba(61, 48, 80, 0.12); }
+.route li.stop1 { background: var(--sky); }
+.route li.stop2 { background: var(--mint); }
+.route li.arrow { background: none; box-shadow: none; padding: 0 2px; color: var(--berry); }
+.chapter { background: var(--card); border-radius: 30px; padding: 28px 30px 32px; box-shadow: 0 6px 18px rgba(61, 48, 80, 0.08); }
+.chapter + .chapter { margin-top: 30px; }
+.chapter .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
+.chapter h3 { font-weight: 800; font-size: 1.9rem; margin: 2px 0 2px; }
+.chapter .where { color: var(--soft-ink); font-weight: 600; }
+.chapter p.story { margin-top: 12px; max-width: 56ch; }
+.chapter .photos { margin-top: 30px; }
+.soon { margin-top: 22px; border: 2px dashed #e6d6c8; border-radius: 20px; padding: 22px; text-align: center; color: var(--soft-ink); font-style: italic; }
+.also { display: grid; gap: 14px; max-width: 720px; }
+.also li { background: var(--card); border-radius: 22px; padding: 16px 22px; box-shadow: 0 5px 14px rgba(61, 48, 80, 0.07); }
+.also .when { font-weight: 700; font-size: 0.9rem; color: var(--berry); }
+.also h3 { font-weight: 700; font-size: 1.3rem; margin: 2px 0 2px; }
+.also p { color: var(--soft-ink); }
+.also a { color: var(--berry); font-weight: 700; }
+.tint { background: #fdebdc; border-radius: 48px 48px 0 0; padding-bottom: 80px; }
+footer { text-align: center; padding: 34px 22px 46px; color: var(--soft-ink); font-size: 0.95rem; background: #fdebdc; }
+footer .heart { color: var(--berry); }
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+  .chapter { padding: 22px 18px 24px; border-radius: 24px; }
+  .tint { border-radius: 32px 32px 0 0; }
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a class="back" href="../">&larr; Back to Livia's page</a></div></div>
+<header class="trip-hero">
+  <div class="wrap">
+    <p class="tag">7 December 2025 &ndash; 11 January 2026</p>
+    <h1>First trip to China</h1>
+    <p class="zh" lang="zh-Hans">第一次回中国</p>
+    <ol class="route" aria-label="Route">
+      <li>Stockholm</li><li class="arrow" aria-hidden="true">&rarr;</li>
+      <li class="stop1">Sanya, Hainan</li><li class="arrow" aria-hidden="true">&rarr;</li>
+      <li class="stop2">Yangzhou, Jiangsu</li><li class="arrow" aria-hidden="true">&rarr;</li>
+      <li>Stockholm</li>
+    </ol>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--sky)">1</span><h2>The trip</h2></div>
+      <p class="lead">Livia's first time in China, one month after her first birthday: Christmas and New Year with both sets of grandparents.</p>
+      <article class="chapter" id="sanya">
+        <p class="when">7 &ndash; 22 December 2025</p>
+        <h3>Sanya</h3>
+        <p class="where">Hainan &middot; <span lang="zh-Hans">海南三亚</span></p>
+        <p class="story">Mum's parents flew in to Sanya, and we spent these weeks there together.</p>
+        <p class="soon">Photos and a short film from Sanya are on their way.</p>
+      </article>
+      <article class="chapter" id="yangzhou">
+        <p class="when">22 December 2025 &ndash; 11 January 2026</p>
+        <h3>Yangzhou</h3>
+        <p class="where">Jiangsu &middot; <span lang="zh-Hans">江苏扬州</span></p>
+        <p class="story">Then on to Yangzhou, Dad's hometown, to be with Dad's parents over Christmas and New Year.</p>
+        <p class="soon">Photos and a short film from Yangzhou are on their way.</p>
+      </article>
+    </div>
+  </section>
+  <section class="tint">
+    <div class="wrap">
+      <div class="title"><span class="dot" style="background:var(--sun)">2</span><h2>While we were there</h2></div>
+      <p class="lead">Two things from Livia's page happened during these weeks.</p>
+      <ul class="also">
+        <li><p class="when">9 December 2025</p><h3>Dad's first letter</h3><p>Written two days into the trip. <a href="../#letters">Read the letter</a></p></li>
+        <li><p class="when">18 December 2025</p><h3>First step</h3><p>Her very first step on her own, during the Sanya weeks. <a href="../#moments">See the big moments</a></p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer><p>Made with <span class="heart" aria-label="love">&#9829;</span> for Livia by her family.</p></footer>
+</body>
+</html>
