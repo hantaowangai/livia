@@ -83,7 +83,12 @@ section { padding: 60px 0; position: relative; }
 .chapter h3 { font-weight: 800; font-size: 1.9rem; margin: 2px 0 2px; }
 .chapter .where { color: var(--soft-ink); font-weight: 600; }
 .chapter p.story { margin-top: 12px; max-width: 56ch; }
-.chapter .photos { margin-top: 30px; }
+.chapter .photos { margin-top: 30px; grid-template-columns: repeat(6, 1fr); }
+.chapter .photos .snap { grid-column: span 2; }
+.chapter .photos .snap.duo { grid-column: span 4; }
+.chapter .photos .snap.duo img { aspect-ratio: 8 / 5; }
+.chapter .photos .snap.half { grid-column: span 3; }
+.chapter .photos .snap.half img { aspect-ratio: 4 / 3; }
 .soon { margin-top: 22px; border: 2px dashed #e6d6c8; border-radius: 20px; padding: 22px; text-align: center; color: var(--soft-ink); font-style: italic; }
 .also { display: grid; gap: 14px; max-width: 720px; }
 .also li { background: var(--card); border-radius: 22px; padding: 16px 22px; box-shadow: 0 5px 14px rgba(61, 48, 80, 0.07); }
@@ -97,6 +102,9 @@ footer .heart { color: var(--berry); }
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
+  .chapter .photos { grid-template-columns: repeat(2, 1fr); }
+  .chapter .photos .snap { grid-column: span 1; }
+  .chapter .photos .snap.duo, .chapter .photos .snap.half, .chapter .photos .snap.solo { grid-column: span 2; }
   .chapter { padding: 22px 18px 24px; border-radius: 24px; }
   .tint { border-radius: 32px 32px 0 0; }
 }
@@ -127,7 +135,17 @@ footer .heart { color: var(--berry); }
         <h3>Sanya</h3>
         <p class="where">Hainan &middot; <span lang="zh-Hans">海南三亚</span></p>
         <p class="story">Mum's parents flew in to Sanya, and we spent these weeks there together.</p>
-        <p class="soon">Photos and a short film from Sanya are on their way.</p>
+        <div class="photos">
+          <figure class="snap duo"><img src="../photos/china/sanya-beach-grandpa.jpg" alt="Livia sitting on the sand in front of Mum while Grandpa leans in holding a toy flower" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>On the beach with Mum and Grandpa</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/sanya-beach-mum.jpg" alt="Mum laughing on the beach, holding Livia in a striped sun hat" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Sun hat and a serious face</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/sanya-hotel-bed.jpg" alt="Livia sitting on a white hotel bed, smiling up at the camera" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Morning in the hotel</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/sanya-stroller.jpg" alt="Livia laughing in her stroller in front of a beach club sign" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Off to the beach club</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/sanya-beach-walk.jpg" alt="Dad holding both of Livia's hands as she walks on the sand" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Walking practice with Dad</figcaption></figure>
+          <figure class="snap duo"><img src="../photos/china/sanya-beach-family.jpg" alt="Dad, Grandma holding Livia, and Grandpa waving on the beach" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Dad, Grandma and Grandpa</figcaption></figure>
+          <figure class="snap solo"><img src="../photos/china/sanya-mall.jpg" alt="Mum pushing Livia in the stroller through a shopping mall with Grandma alongside" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Shopping with Mum and Grandma</figcaption></figure>
+          <figure class="snap half"><img src="../photos/china/sanya-pool.jpg" alt="Dad, Livia and Mum in the hotel pool" width="740" height="555" loading="lazy" decoding="async"><figcaption>Pool day</figcaption></figure>
+          <figure class="snap half"><img src="../photos/china/sanya-dinner.jpg" alt="Livia with her pacifier on Grandma's lap at a restaurant table, Grandpa beside them" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Dinner with Grandma and Grandpa</figcaption></figure>
+        </div>
       </article>
       <article class="chapter" id="yangzhou">
         <p class="when">22 December 2025 &ndash; 11 January 2026</p>
