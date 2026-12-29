@@ -90,6 +90,9 @@ section { padding: 60px 0; position: relative; }
 .chapter .photos .snap.half { grid-column: span 3; }
 .chapter .photos .snap.wide { grid-column: 1 / -1; }
 .chapter .photos .snap.half img { aspect-ratio: 4 / 3; }
+.clips { display: grid; grid-template-columns: repeat(2, minmax(0, 280px)); gap: 28px; margin-top: 34px; }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; background: #1d1826; object-fit: cover; }
+.clip figcaption { font-family: var(--display); font-weight: 500; font-size: 1.05rem; text-align: center; margin-top: 8px; color: var(--soft-ink); }
 .soon { margin-top: 22px; border: 2px dashed #e6d6c8; border-radius: 20px; padding: 22px; text-align: center; color: var(--soft-ink); font-style: italic; }
 .also { display: grid; gap: 14px; max-width: 720px; }
 .also li { background: var(--card); border-radius: 22px; padding: 16px 22px; box-shadow: 0 5px 14px rgba(61, 48, 80, 0.07); }
@@ -104,6 +107,7 @@ footer .heart { color: var(--berry); }
   body { font-size: 17px; }
   .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
   .chapter .photos { grid-template-columns: repeat(2, 1fr); grid-auto-flow: dense; }
+  .clips { gap: 16px; }
   .chapter .photos .snap { grid-column: span 1; }
   .chapter .photos .snap.duo, .chapter .photos .snap.half, .chapter .photos .snap.solo, .chapter .photos .snap.wide { grid-column: span 2; }
   .chapter { padding: 22px 18px 24px; border-radius: 24px; }
@@ -162,6 +166,8 @@ footer .heart { color: var(--berry); }
           <figure class="snap"><img src="../photos/china/yz-mall.jpg" alt="Grandma pushing Livia in the stroller through a shopping mall" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Shopping with Grandma</figcaption></figure>
           <figure class="snap"><img src="../photos/china/yz-stroller.jpg" alt="Livia laughing in her stroller outside a colourful building" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Out for a stroll</figcaption></figure>
           <figure class="snap"><img src="../photos/china/yz-play.jpg" alt="Livia smiling up at the camera with a toy pot, a boy in a blue jacket playing with building blocks behind her" width="960" height="1281" style="aspect-ratio:960/1281" loading="lazy" decoding="async"><figcaption>Playtime</figcaption></figure>
+          <figure class="snap solo"><img src="../photos/china/yz-park.jpg" alt="Grandma smiling behind the stroller on a lakeside boardwalk, Livia bundled in a fluffy winter suit" width="960" height="1200" loading="lazy" decoding="async"><figcaption>A walk in the park with Grandma</figcaption></figure>
+          <figure class="snap duo"><img src="../photos/china/yz-track.jpg" alt="Grandpa pushing Livia in the stroller along a running track" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Laps with Grandpa</figcaption></figure>
           <figure class="snap wide"><img src="../photos/china/yz-family.jpg" alt="Twenty family members posing in two rows, with Livia on a lap in the middle" width="1800" height="1080" loading="lazy" decoding="async"><figcaption>The whole family in Yangzhou</figcaption></figure>
           <figure class="snap"><img src="../photos/china/yz-cuddle1.jpg" alt="A girl in a pink jumper holding Livia" width="847" height="1058" loading="lazy" decoding="async"><figcaption>Hold by cousin</figcaption></figure>
           <figure class="snap"><img src="../photos/china/yz-cuddle2.jpg" alt="An older girl holding Livia, who smiles at the camera" width="903" height="1129" loading="lazy" decoding="async"><figcaption>Hold by little aunt</figcaption></figure>
@@ -170,6 +176,10 @@ footer .heart { color: var(--berry); }
           <figure class="snap"><img src="../photos/china/yz-smiles.jpg" alt="A woman in glasses holding a laughing Livia, with Grandma beside them" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Dinner with great-aunt</figcaption></figure>
           <figure class="snap duo"><img src="../photos/china/yz-cheers.jpg" alt="Grandpa, Grandma, Mum and Dad raising glasses around Livia in her high chair" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Last dinner in Shanghai</figcaption></figure>
           <figure class="snap"><img src="../photos/china/yz-chair.jpg" alt="Livia sitting in a large carved wooden armchair" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Sit on Grandpa's seat</figcaption></figure>
+        </div>
+        <div class="clips">
+          <figure class="clip"><video controls playsinline preload="metadata" poster="../video/yz-walking-poster.jpg" width="720" height="1280" aria-label="Video: Grandma holding both of Livia's hands as she walks across the play mat"><source src="../video/yz-walking.mp4" type="video/mp4"></video><figcaption>Walking practice with Grandma</figcaption></figure>
+          <figure class="clip"><video controls playsinline preload="metadata" poster="../video/yz-airport-poster.jpg" width="320" height="568" aria-label="Video: Livia sitting on an airport floor, smiling, then crawling off towards the seats"><source src="../video/yz-airport.mp4" type="video/mp4"></video><figcaption>Exploring the airport</figcaption></figure>
         </div>
       </article>
     </div>
