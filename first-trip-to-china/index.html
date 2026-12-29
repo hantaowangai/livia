@@ -88,6 +88,7 @@ section { padding: 60px 0; position: relative; }
 .chapter .photos .snap.duo { grid-column: span 4; }
 .chapter .photos .snap.duo img { aspect-ratio: 8 / 5; }
 .chapter .photos .snap.half { grid-column: span 3; }
+.chapter .photos .snap.wide { grid-column: 1 / -1; }
 .chapter .photos .snap.half img { aspect-ratio: 4 / 3; }
 .soon { margin-top: 22px; border: 2px dashed #e6d6c8; border-radius: 20px; padding: 22px; text-align: center; color: var(--soft-ink); font-style: italic; }
 .also { display: grid; gap: 14px; max-width: 720px; }
@@ -102,9 +103,9 @@ footer .heart { color: var(--berry); }
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .photos { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
-  .chapter .photos { grid-template-columns: repeat(2, 1fr); }
+  .chapter .photos { grid-template-columns: repeat(2, 1fr); grid-auto-flow: dense; }
   .chapter .photos .snap { grid-column: span 1; }
-  .chapter .photos .snap.duo, .chapter .photos .snap.half, .chapter .photos .snap.solo { grid-column: span 2; }
+  .chapter .photos .snap.duo, .chapter .photos .snap.half, .chapter .photos .snap.solo, .chapter .photos .snap.wide { grid-column: span 2; }
   .chapter { padding: 22px 18px 24px; border-radius: 24px; }
   .tint { border-radius: 32px 32px 0 0; }
 }
@@ -152,7 +153,24 @@ footer .heart { color: var(--berry); }
         <h3>Yangzhou</h3>
         <p class="where">Jiangsu &middot; <span lang="zh-Hans">江苏扬州</span></p>
         <p class="story">Then on to Yangzhou, Dad's hometown, to be with Dad's parents over Christmas and New Year.</p>
-        <p class="soon">Photos and a short film from Yangzhou are on their way.</p>
+        <div class="photos">
+          <figure class="snap"><img src="../photos/china/yz-haircut.jpg" alt="Mum holding Livia, who has a freshly cut fringe and a pacifier, in a children's hair salon" width="847" height="1059" loading="lazy" decoding="async"><figcaption>Fresh haircut</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-duck.jpg" alt="Livia sitting on a green play mat, holding out a yellow rubber duck" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Here, have a duck</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-dad.jpg" alt="Dad standing next to Livia, who sits on a counter and smiles" width="960" height="1200" loading="lazy" decoding="async"><figcaption>With Dad</figcaption></figure>
+          <figure class="snap duo"><img src="../photos/china/yz-elders.jpg" alt="Mum holding Livia on a sofa beside an elderly couple, with Dad at the other end" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>A visit with the elders</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-grandpa.jpg" alt="Grandpa holding Livia in the living room" width="960" height="1200" loading="lazy" decoding="async"><figcaption>In Grandpa's arms</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-mall.jpg" alt="Grandma pushing Livia in the stroller through a shopping mall" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Shopping with Grandma</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-stroller.jpg" alt="Livia laughing in her stroller outside a colourful building" width="960" height="1200" loading="lazy" decoding="async"><figcaption>Out for a stroll</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-play.jpg" alt="Close-up of Livia smiling while playing with a toy pot" width="819" height="1023" loading="lazy" decoding="async"><figcaption>Playtime</figcaption></figure>
+          <figure class="snap wide"><img src="../photos/china/yz-family.jpg" alt="Twenty family members posing in two rows, with Livia on a lap in the middle" width="1800" height="1080" loading="lazy" decoding="async"><figcaption>The whole family in Yangzhou</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-cuddle1.jpg" alt="A girl in a pink jumper holding Livia" width="847" height="1058" loading="lazy" decoding="async"><figcaption>Passed around&hellip;</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-cuddle2.jpg" alt="An older girl holding Livia, who smiles at the camera" width="903" height="1129" loading="lazy" decoding="async"><figcaption>&hellip;and around</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-girls.jpg" alt="Three girls crouching around Livia in a high chair" width="960" height="1200" loading="lazy" decoding="async"><figcaption>With the big girls</figcaption></figure>
+          <figure class="snap duo"><img src="../photos/china/yz-together.jpg" alt="Mum holding Livia in the middle of a row of nine family members" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>All together</figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-smiles.jpg" alt="A woman in glasses holding a laughing Livia, with Grandma beside them" width="960" height="1200" loading="lazy" decoding="async"><figcaption>All smiles</figcaption></figure>
+          <figure class="snap duo"><img src="../photos/china/yz-cheers.jpg" alt="Grandpa, Grandma, Mum and Dad raising glasses around Livia in her high chair" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Cheers! <span lang="zh-Hans">干杯</span></figcaption></figure>
+          <figure class="snap"><img src="../photos/china/yz-chair.jpg" alt="Livia sitting in a large carved wooden armchair" width="960" height="1200" loading="lazy" decoding="async"><figcaption>The big chair</figcaption></figure>
+        </div>
       </article>
     </div>
   </section>
